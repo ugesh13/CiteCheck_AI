@@ -117,21 +117,13 @@ EMBEDDED_INDEX_HTML = """<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="refresh" content="0;url=/" />
     <title>CiteCheck AI</title>
-    <meta name="description" content="CiteCheck AI — Brand compliance verification engine." />
-    <meta name="robots" content="index, follow" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <link rel="apple-touch-icon" href="/favicon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="/assets/index-DwMW7xm5.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-pTURVlnv.css">
+    <script>location.replace('/');</script>
   </head>
   <body>
-    <div id="root"></div>
+    <p>Redirecting to <a href="/">CiteCheck AI</a>...</p>
   </body>
 </html>
 """
