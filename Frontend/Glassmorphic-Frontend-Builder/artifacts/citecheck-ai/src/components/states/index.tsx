@@ -108,10 +108,10 @@ export function LoadingState({
       {variant === 'cards' && (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {Array.from({ length: count }).map((_, i) => (
-            <div key={i} className="glass rounded-2xl p-5 space-y-3 animate-pulse">
-              <div className="h-3 w-20 rounded bg-white/10" />
-              <div className="h-8 w-24 rounded bg-white/15" />
-              <div className="h-2.5 w-full rounded bg-white/10" />
+            <div key={i} className="glass rounded-2xl p-5 space-y-3">
+              <div className="skeleton h-3 w-20 rounded-full" />
+              <div className="skeleton h-8 w-24 rounded-lg" />
+              <div className="skeleton h-2.5 w-full rounded" />
             </div>
           ))}
         </div>

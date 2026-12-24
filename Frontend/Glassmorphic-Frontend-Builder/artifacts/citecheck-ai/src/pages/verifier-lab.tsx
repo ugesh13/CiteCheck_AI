@@ -178,7 +178,7 @@ export function VerifierLabPage() {
       <div className="mb-7 flex flex-wrap items-end justify-between gap-4">
         <div>
           <div className="mono text-[10px] font-medium uppercase tracking-[.2em] text-teal-600 dark:text-teal-300">
-            Round 3 Engine Transparency
+            Engine Transparency
           </div>
           <h1 className="display mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
             Five-Gate Verifier Laboratory
