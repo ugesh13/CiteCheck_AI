@@ -507,38 +507,8 @@ function AppShell({ children }: { children: ReactNode }) {
           <div className="mt-4 grid gap-1"><Link href="/how-it-works" className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-xs text-muted-foreground hover:bg-white/5 hover:text-foreground"><CircleHelp size={15} />How it works</Link><Link href="/settings" className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-xs text-muted-foreground hover:bg-white/5 hover:text-foreground"><Settings2 size={15} />Settings</Link></div>
         </div>
       </aside>
-      <main className="min-w-0 flex-1 px-4 pb-48 pt-7 sm:px-7 lg:px-8 lg:pb-52">{children}</main>
+      <main className="min-w-0 flex-1 px-4 pb-28 pt-7 sm:px-7 lg:px-8 lg:pb-16">{children}</main>
     </div>
-    {user && (
-      <nav
-        aria-label="Quick navigation"
-        className={`dock-shell fixed bottom-5 left-1/2 z-40 hidden -translate-x-1/2 items-center gap-1 rounded-[1.35rem] border border-white/15 bg-slate-950/90 p-2 text-white backdrop-blur-2xl transition-all duration-300 lg:flex ${
-          showDock ? 'translate-y-0 opacity-100' : 'translate-y-24 opacity-0 pointer-events-none'
-        }`}
-      >
-        {(visibleNav || []).slice(0, 5).map(({ href, label, icon: Icon }) => (
-          <Link
-            key={href}
-            href={href}
-            title={label}
-            aria-label={label}
-            className={`group grid h-12 w-12 place-items-center rounded-2xl transition duration-200 hover:-translate-y-2 hover:scale-[1.18] hover:bg-white/10 ${
-              path === href ? 'bg-teal-300 text-slate-950 shadow-lg shadow-teal-300/15' : 'text-white/80'
-            }`}
-          >
-            <Icon size={19} />
-          </Link>
-        ))}
-        <Link
-          href="/settings"
-          title="Settings"
-          aria-label="Settings"
-          className="grid h-12 w-12 place-items-center rounded-2xl text-white/80 transition hover:-translate-y-2 hover:scale-[1.18] hover:bg-white/10"
-        >
-          <Settings2 size={19} />
-        </Link>
-      </nav>
-    )}
     {user && (
       <nav
         aria-label="Mobile navigation"

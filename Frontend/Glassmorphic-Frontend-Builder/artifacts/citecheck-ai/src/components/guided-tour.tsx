@@ -168,7 +168,7 @@ export function GuidedTour() {
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-2">
                 <span className="mono text-[10px] font-bold uppercase tracking-wider text-teal-600 dark:text-teal-200">
-                  Judges' 7-Step Interactive Verification Tour
+                  Guided 7-Step Interactive Verification Tour
                 </span>
                 <Tag tone="teal">{currentStep.badge}</Tag>
                 <span className="mono text-[10px] text-muted-foreground">
